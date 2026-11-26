@@ -41,7 +41,7 @@ Beyond coding, I am the founder of the YouTube channel **"Lập trình là cuộ
   <a href="https://www.linkedin.com/in/richard-do-36164172/" target="blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="Richard Do LinkedIn" />
   </a>
-  <a href="https://www.youtube.com/@Lập trình là cuộc sống" target="blank">
+  <a href="https://www.youtube.com/@laptrinhlacuocsong" target="blank">
     <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Lập trình là cuộc sống YouTube" />
   </a>
 </p>
